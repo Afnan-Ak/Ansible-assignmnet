@@ -1,0 +1,13 @@
+---
+- name: Update system packages
+  dnf:
+    name: "*"
+    state: latest
+
+- name: Install Node.js, npm, git
+  dnf:
+    name:
+      - nodejs
+      - npm
+      - git
+    state: present

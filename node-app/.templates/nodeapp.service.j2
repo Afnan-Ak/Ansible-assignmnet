@@ -1,0 +1,13 @@
+[Unit]
+Description=NodeJS App
+After=network.target
+
+[Service]
+WorkingDirectory=/home/ec2-user/node-app
+ExecStart=/usr/bin/npm start
+Restart=always
+User=ec2-user
+Environment=PORT=3000
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+---
+- name: Deploy NodeJS App to EC2
+  hosts: ec2
+  become: yes
+  roles:
+    - nodeapp
